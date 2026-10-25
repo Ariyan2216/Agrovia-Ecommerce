@@ -1,0 +1,230 @@
+/* Basic page styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f5f5ed;
+}
+
+header {
+    background-color: #387339;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+/* Navigation links wrap on smaller screens */
+nav {
+    background-color: #e2ebd8;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #b8c8aa;
+}
+
+nav a {
+    display: inline-block;
+    color: #234d25;
+    text-decoration: none;
+    padding: 6px 12px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #387339;
+    color: white;
+}
+
+a {
+    color: #285c2b;
+}
+
+a:hover {
+    color: #142f16;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #326635;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #326635;
+    font-size: 20px;
+}
+
+.welcome {
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+}
+
+.banner {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.content-image {
+    display: block;
+    width: 440px;
+    margin-bottom: 15px;
+}
+
+/* Simple rows of cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    flex: 1 1 230px;
+    border: 1px solid #cccccc;
+    background-color: #fafbf7;
+    padding: 15px;
+}
+
+.card:hover {
+    border-color: #387339;
+    background-color: #eff5e9;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.button,
+button {
+    display: inline-block;
+    background-color: #387339;
+    color: white;
+    border: 1px solid #28552a;
+    padding: 8px 18px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #28552a;
+    color: white;
+    text-decoration: none;
+}
+
+/* Contact form */
+form {
+    max-width: 550px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+input,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999999;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+/* Crop table */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+th,
+td {
+    border: 1px solid #aaaaaa;
+    text-align: left;
+    padding: 10px;
+}
+
+th {
+    background-color: #e2ebd8;
+}
+
+footer {
+    background-color: #e2ebd8;
+    border-top: 1px solid #b8c8aa;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        padding: 6px 8px;
+    }
+
+    .card {
+        flex-basis: 100%;
+    }
+}
+
+button:disabled {
+    background-color: #dddddd;
+    border-color: #aaaaaa;
+    color: #555555;
+    cursor: default;
+}
